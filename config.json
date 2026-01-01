@@ -1,0 +1,9 @@
+{
+  "landingUrl": "https://moka-group.com",
+  "allowedDomains": [
+    "moka-group.com",
+    "hm.com",
+    "www.moka-group.com"
+    "www.hm.com"
+  ]
+}
